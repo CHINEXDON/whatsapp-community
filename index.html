@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Community</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="mainfest.json">
+<meta name="theme-color" content="#0077ff">
+  </head>
+<body>
+
+  <!-- Home -->
+  <section id="home" class="active">
+    <div class="hero">
+      <h1>Welcome to Our WhatsApp Community</h1>
+      <p>Connect, learn, and grow together 🚀</p>
+      <button onclick="window.open('https://chat.whatsapp.com/your-link', '_blank')">
+        Join Our WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Our community is built to bring people together, share knowledge, and support each other. 
+    <br><br>
+    <strong>Mission:</strong> To empower individuals through shared knowledge.  
+    <br>
+    <strong>Vision:</strong> A global family connected by collaboration.  
+    <br>
+    <strong>Values:</strong> Respect, Growth, Unity.</p>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>Community Blog & Updates</h2>
+    <div class="grid">
+      <div class="card"><h3>📢 Announcement 1</h3><p>We’re hosting our first community webinar next week!</p></div>
+      <div class="card"><h3>🔥 Update</h3><p>New mentors have joined the platform to guide you.</p></div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="card"><strong>Community Meetup</strong><p>Date: 15th Sept 2025<br>Location: Lagos, Nigeria</p></div>
+    <div class="card"><strong>Online Workshop</strong><p>Date: 20th Sept 2025<br>Platform: Zoom</p></div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="grid">
+      <img src="https://via.placeholder.com/300" alt="Event 1" class="card">
+      <img src="https://via.placeholder.com/300" alt="Event 2" class="card">
+      <img src="https://via.placeholder.com/300" alt="Event 3" class="card">
+    </div>
+  </section>
+
+  <!-- Admins & Mentors -->
+  <section id="team">
+    <h2>Our Admins & Mentors</h2>
+    <div class="grid">
+      <div class="card" style="text-align:center;">
+        <img src="https://via.placeholder.com/120" style="border-radius:50%;"><h3>Jane Doe</h3><p>Admin</p>
+      </div>
+      <div class="card" style="text-align:center;">
+        <img src="https://via.placeholder.com/120" style="border-radius:50%;"><h3>John Smith</h3><p>Mentor</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <h2>What Our Members Say</h2>
+    <div class="grid">
+      <div class="card"><p>"This community changed my life!"</p><strong>- Alex</strong></div>
+      <div class="card"><p>"So much value and amazing people here."</p><strong>- Sarah</strong></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>FAQ</h2>
+    <div class="faq-item">
+      <div class="faq-question">How do I join?</div>
+      <div class="faq-answer">Click the "Join WhatsApp" button on the homepage.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is it free?</div>
+      <div class="faq-answer">Yes, joining our community is 100% free.</div>
+    </div>
+  </section>
+
+  <section id="contact">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <div class="form-group">
+      <input type="text" id="name" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+      <input type="email" id="email" placeholder="Your Email" required>
+    </div>
+    <div class="form-group">
+      <textarea id="message" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 WhatsApp Community</p>
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+  </footer>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="#home" class="active"><i class="fa-solid fa-house"></i></a>
+    <a href="#about"><i class="fa-solid fa-users"></i></a>
+    <a href="#blog"><i class="fa-solid fa-blog"></i></a>
+    <a href="#events"><i class="fa-solid fa-calendar"></i></a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+  
+  <!-- Install Button -->
+  <button id="installBtn">📲 Install App</button>
+
+  <script src="script.js"></script>
+  <script src="service-worker.js"></script>
+
+  
+</body>
+</html>
